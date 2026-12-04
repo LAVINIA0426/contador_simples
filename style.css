@@ -1,0 +1,53 @@
+    @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+       body{
+        text-align: center;
+       }
+       h1{
+        font-family: "Bitcount Grid Double", system-ui;
+        color: blue;
+       }
+        button{
+            height: 50px;
+            width: 50px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bolder;
+            border-radius: 100px;
+            border-style: solid 2px;
+            border-color: blue;
+            color: blue;
+        }
+
+        button:hover{
+            cursor: pointer;
+            background-color: rgba(0, 0, 255, 0.601);
+            color: white;
+        }
+        main{
+            background-color: cornflowerblue;
+            border-color: blue;
+            border-style: solid;
+            border-radius: 10px;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+        }
+
+        #botoes{
+            padding: 20px;
+        }
+
+        #res{
+            color: blue;
+            border-radius: 10px;
+            border-color: blue;
+            border-style: solid;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            text-align: center;
+            padding: 10px;
+            margin: 0 auto 10px auto;
+            height: 20px;
+            width: 200px;
+            background-color: aliceblue;
+        }
